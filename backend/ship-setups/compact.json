@@ -1,0 +1,1 @@
+{"id":"compact","name":"Compact Training","boardSize":8,"ships":[{"id":"battleship","name":"Battleship","size":4},{"id":"cruiser","name":"Cruiser","size":3},{"id":"destroyer-a","name":"Destroyer A","size":2},{"id":"destroyer-b","name":"Destroyer B","size":2}]}

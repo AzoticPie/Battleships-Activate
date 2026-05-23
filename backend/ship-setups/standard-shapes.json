@@ -1,0 +1,13 @@
+{
+  "id": "standard-shapes",
+  "name": "Standard",
+  "boardSize": 10,
+  "ships": [
+    { "id": "patrol", "name": "1x2", "size": 2, "shape": ["xx"] },
+    { "id": "scout", "name": "1x3", "size": 3, "shape": ["xxx"] },
+    { "id": "cruiser", "name": "1x4", "size": 4, "shape": ["xxxx"] },
+    { "id": "carrier", "name": "1x5", "size": 5, "shape": ["xxxxx"] },
+    { "id": "submarine", "name": "Submarine", "size": 4, "shape": ["oxo", "xxx"] },
+    { "id": "aircruiser", "name": "Aircruiser", "size": 6, "shape": ["oxxx", "xxxo"] }
+  ]
+}

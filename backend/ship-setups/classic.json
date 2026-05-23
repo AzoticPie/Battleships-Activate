@@ -1,0 +1,1 @@
+{"id":"classic","name":"Classic 5 Ships","boardSize":10,"ships":[{"id":"carrier","name":"Carrier","size":5},{"id":"battleship","name":"Battleship","size":4},{"id":"cruiser","name":"Cruiser","size":3},{"id":"submarine","name":"Submarine","size":3},{"id":"destroyer","name":"Destroyer","size":2}]}
